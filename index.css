@@ -1,0 +1,30 @@
+body{
+    background-color: bisque;
+    color:black;
+    background:linear-gradient(to left,sandybrown ,lightblue;
+
+.container{
+    border: 3px solid black:
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    margin: 20px 20px 20px 20px; 
+    color: black;
+    border-radius: 50px;
+    box-shadow: 10px 10px 5px sandybrown;
+
+    conteinr:hover{
+        box-shadow: 15px 15px 10px sandybrown;
+        background-color: darkorchid;
+
+        container input[
+            width:200px;
+            hright:30px;
+            text-aligh:center;
+            border-radius: 10px;
+            border: 2px darkred;
+            background-color: beige;
+            box-shadow: 10px;
+            fornt-family:georgia, 'times new roman',times, serif;
+            front-weight:100px;
+            front-size:medium;
+    

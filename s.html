@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Random bg Color</h1>
+    <button onclick="change()"> Change color</button>
+    <button onclick="Alert('Sucessful')">Alert</button>
+    <h1 id="head"> Hello Student!</h1>
+    <button onclick="text()">Change Text</button>
+
+    <script>
+        function change(){
+            condst randomcolor = ["red", "blue", "green", "yellow", "pink", "purple"]
+            let color = rendomcolor[Math.floor(Math.random()*randomcolor.length)];
+            document.body.style.backgroundcolor = color;
+
+        }
+
+        function text(){
+            document.getElementById("head").textContent = "lets go to the session";
+        }
+        </script>
+</body>
+</html>
